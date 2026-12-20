@@ -1,0 +1,184 @@
+/* BACKGROUND DESIGN */
+body {
+    background-color: #f4f7fb;
+    color: #333;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* MAIN HEADER */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.header h1 { color: #2878b5; }
+.header p { color: #777; }
+
+/* DASHBOARD CARDS */
+.dashboard {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+.card {
+    background-color: white;
+    width: 220px;
+    padding: 20px;
+    border: 1px solid #dce5ee;
+    border-radius: 8px;
+    text-align: center;
+    box-sizing: border-box;
+}
+.card h3 { color: #666; }
+.card h2 { color: #2878b5; font-size: 22px; }
+
+/* FORM DESIGN */
+.form-box {
+    width: 400px;
+    max-width: 100%;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #dce5ee;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+.form-box h2 {
+    text-align: center;
+    color: #2878b5;
+}
+.field-div { margin-bottom: 15px; }
+label { font-weight: bold; }
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 7px;
+    background-color: #f8fafc;
+    border: 1px solid #ccd6e0;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+textarea { height: 75px; resize: vertical; }
+
+/* ADD AND UPDATE BUTTON */
+input[type="submit"] {
+    width: 100%;
+    padding: 11px;
+    background-color: #2878b5;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+input[type="submit"]:hover { background-color: #1d6093; }
+.message {
+    text-align: center;
+    color: #218653;
+    font-weight: bold;
+}
+.cancel-link {
+    display: block;
+    text-align: center;
+    color: #2878b5;
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+/* EXPENSE RECORDS */
+.records { margin-top: 40px; }
+.records h2 {
+    text-align: center;
+    color: #2878b5;
+}
+
+/* SEARCH BOX */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+.search-box input[type="text"],
+.search-box select {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccd6e0;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+.search-box .search-btn {
+    width: auto;
+    margin-top: 7px;
+    padding: 10px 18px;
+}
+.clear-btn {
+    display: inline-block;
+    margin-top: 7px;
+    padding: 10px 18px;
+    background-color: #e5edf5;
+    color: #345;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* TABLE DESIGN */
+.table-box {
+    width: 100%;
+    overflow-x: auto;
+}
+table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    background-color: white;
+}
+th {
+    background-color: #2878b5;
+    color: white;
+    padding: 13px;
+}
+td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+tr:nth-child(even) { background-color: #f1f6fa; }
+
+/* EDIT AND DELETE BUTTONS */
+.action-cell { white-space: nowrap; }
+.edit-btn,
+.delete-btn {
+    display: inline-block;
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 13px;
+    margin: 2px;
+}
+.edit-btn { background-color: #28a66a; }
+.delete-btn { background-color: #dc5555; }
+.edit-btn:hover { background-color: #218653; }
+.delete-btn:hover { background-color: #b93636; }
+
+/* MOBILE SCREEN */
+@media (max-width: 600px) {
+    body { padding: 10px; }
+    .search-box {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .form-box { padding: 18px; }
+    .header h1 { font-size: 25px; }
+}
